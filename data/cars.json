@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "otherClassKeywords": [
+    "Hyper_",
+    "LMP2",
+    "LMP3",
+    "GTE_",
+    "GT3_Logitech G Challenge_"
+  ],
+  "leMansTrackKeywords": [
+    "LeMans",
+    "Le Mans",
+    "Sarthe"
+  ],
+  "cars": [
+    {
+      "id": "ferrari",
+      "displayName": "Ferrari 296 LMGT3",
+      "standardRpm": 7300,
+      "leMansRpm": 7300,
+      "keywords": [
+        "AF Corse",
+        "Spirit of Race",
+        "Kessel",
+        "GR Racing",
+        "Ferrari"
+      ],
+      "priority": 10
+    },
+    {
+      "id": "aston",
+      "displayName": "Aston Martin Vantage AMR LMGT3",
+      "standardRpm": 6950,
+      "leMansRpm": 6950,
+      "keywords": [
+        "Heart of Racing",
+        "Station",
+        "Aston"
+      ],
+      "priority": 10
+    },
+    {
+      "id": "bmw",
+      "displayName": "BMW M4 LMGT3",
+      "standardRpm": 6950,
+      "leMansRpm": 6850,
+      "keywords": [
+        "WRT",
+        "BMW"
+      ],
+      "priority": 10
+    },
+    {
+      "id": "mclaren",
+      "displayName": "McLaren 720S LMGT3 Evo",
+      "standardRpm": 7600,
+      "leMansRpm": 7700,
+      "keywords": [
+        "United Autosports",
+        "Garage 59",
+        "Inception",
+        "McLaren"
+      ],
+      "priority": 10
+    },
+    {
+      "id": "porsche",
+      "displayName": "Porsche 911 GT3 R LMGT3",
+      "standardRpm": 8800,
+      "leMansRpm": 8900,
+      "keywords": [
+        "Iron Dames",
+        "High Class",
+        "Manthey",
+        "Porsche"
+      ],
+      "conditionalRules": [
+        {
+          "keyword": "Proton",
+          "minMaxRpm": 9000
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "ford",
+      "displayName": "Ford Mustang LMGT3",
+      "standardRpm": 7950,
+      "leMansRpm": 7850,
+      "keywords": [
+        "Ford"
+      ],
+      "conditionalRules": [
+        {
+          "keyword": "Proton",
+          "maxMaxRpmExclusive": 9000,
+          "requirePositiveMaxRpm": true
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "lexus",
+      "displayName": "Lexus RC F LMGT3",
+      "standardRpm": 6950,
+      "leMansRpm": 7150,
+      "keywords": [
+        "Akkodis",
+        "Lexus"
+      ],
+      "priority": 10
+    },
+    {
+      "id": "lambo",
+      "displayName": "Lamborghini Huracan LMGT3 Evo2",
+      "standardRpm": 8200,
+      "leMansRpm": 8100,
+      "keywords": [
+        "Lamborghini",
+        "Lambo"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "mercedes",
+      "displayName": "Mercedes-AMG LMGT3",
+      "standardRpm": 7000,
+      "leMansRpm": 7100,
+      "keywords": [
+        "Mercedes"
+      ],
+      "conditionalRules": [
+        {
+          "keyword": "Iron Lynx",
+          "excludeCarIds": [
+            "lambo"
+          ]
+        }
+      ],
+      "priority": 20
+    },
+    {
+      "id": "corvette",
+      "displayName": "Corvette Z06 LMGT3.R",
+      "standardRpm": 7600,
+      "leMansRpm": 7700,
+      "keywords": [
+        "TF Sport",
+        "Corvette"
+      ],
+      "priority": 10
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+1 ICON "icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "LMU GT3 Optimal Shift Beep"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "InternalName", "lmu-shift-beep"
+      VALUE "OriginalFilename", "lmu-shift-beep.exe"
+      VALUE "ProductName", "LMU GT3 Optimal Shift Beep"
+      VALUE "ProductVersion", "1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END
