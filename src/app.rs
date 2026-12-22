@@ -1121,7 +1121,12 @@ impl LmuShiftBeepApp {
                         };
                         if show_reset
                             && ui
-                                .button(egui::RichText::new(s.default_btn).size(12.0 * sc).strong())
+                                .button(
+                                    egui::RichText::new(s.default_btn)
+                                        .size(12.0 * sc)
+                                        .strong()
+                                        .color(p.text_primary),
+                                )
                                 .on_hover_text(s.default_tooltip)
                                 .clicked()
                         {
@@ -1250,7 +1255,10 @@ impl LmuShiftBeepApp {
                         changed |= ui
                             .checkbox(
                                 &mut self.settings.overlay_locked,
-                                egui::RichText::new(s.overlay_lock).size(12.0 * sc).strong(),
+                                egui::RichText::new(s.overlay_lock)
+                                    .size(12.0 * sc)
+                                    .strong()
+                                    .color(p.text_primary),
                             )
                             .on_hover_text(s.overlay_lock_tip)
                             .changed();
@@ -1259,7 +1267,8 @@ impl LmuShiftBeepApp {
                                 &mut self.settings.overlay_auto_hide,
                                 egui::RichText::new(s.overlay_auto_hide)
                                     .size(12.0 * sc)
-                                    .strong(),
+                                    .strong()
+                                    .color(p.text_primary),
                             )
                             .changed();
                         let prev_btn = egui::Button::new(
@@ -1290,7 +1299,12 @@ impl LmuShiftBeepApp {
                         }
                         if self.settings.overlay_pos.is_some()
                             && ui
-                                .button(egui::RichText::new("↺").size(12.0 * sc).strong())
+                                .button(
+                                    egui::RichText::new(s.reset_btn)
+                                        .size(12.0 * sc)
+                                        .strong()
+                                        .color(p.text_primary),
+                                )
                                 .on_hover_text(s.overlay_reset_pos_tip)
                                 .clicked()
                         {
@@ -1426,7 +1440,12 @@ impl LmuShiftBeepApp {
                         });
 
                     if ui
-                        .button(egui::RichText::new(s.test_btn).size(12.5 * sc).strong())
+                        .button(
+                            egui::RichText::new(s.test_btn)
+                                .size(12.5 * sc)
+                                .strong()
+                                .color(p.text_primary),
+                        )
                         .on_hover_text(s.test_tip)
                         .clicked()
                     {
@@ -1442,7 +1461,14 @@ impl LmuShiftBeepApp {
                         .add_enabled(
                             !busy,
                             egui::Button::new(
-                                egui::RichText::new(import_label).size(12.5 * sc).strong(),
+                                egui::RichText::new(import_label)
+                                    .size(12.5 * sc)
+                                    .strong()
+                                    .color(if busy {
+                                        p.text_disabled
+                                    } else {
+                                        p.text_primary
+                                    }),
                             ),
                         )
                         .on_hover_text(s.add_tip)
