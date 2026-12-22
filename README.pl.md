@@ -53,7 +53,7 @@ Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/
 Wszystko zapisuje się w `%AppData%\LmuShiftBeep\`:
 - `settings.json`, `cars.override.json` — ustawienia
 - `sounds\` — własne dźwięki
-- `logos\` — opcjonalne ikony aut PNG (np. `ferrari.png`); bez nich są zwykłe odznaki
+- `logos\` — opcjonalne ikony aut PNG (np. `ferrari.png`). Nie mogę udostępniać logotypów marek (znaki towarowe) — jeśli chcesz ich używać na własny użytek, wrzuć własne pliki PNG do tego folderu; bez nich wyświetlane są zwykłe odznaki.
 
 ## SmartScreen
 Plik `.exe` nie jest podpisany — przy pierwszym uruchomieniu kliknij *Więcej informacji → Uruchom mimo to*.

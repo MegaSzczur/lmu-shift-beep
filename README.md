@@ -53,7 +53,7 @@ Shift point data by **Blamant** — [YouTube](https://www.youtube.com/watch?v=9a
 Everything is stored in `%AppData%\LmuShiftBeep\`:
 - `settings.json`, `cars.override.json` — settings
 - `sounds\` — custom audio files
-- `logos\` — optional custom PNG car icons (e.g. `ferrari.png`); falls back to built-in geometric badges
+- `logos\` — optional custom PNG car icons (e.g. `ferrari.png`). Real brand logos are not bundled because they are trademarks — if you want them for personal use, place your own PNGs here; otherwise built-in geometric badges are used.
 
 ## SmartScreen
 The `.exe` is unsigned — on first launch, click *More info → Run anyway*.
