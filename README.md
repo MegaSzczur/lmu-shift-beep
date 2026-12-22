@@ -73,4 +73,4 @@ cargo build --release
 ## License
 [MIT](LICENSE)
 
-Built with assistance from Google Gemini.
+Built with assistance from Google Gemini. Feedback is welcome — I'm not a programmer, so there may be rough edges or bugs.

@@ -73,4 +73,4 @@ cargo build --release
 ## Licencja
 [MIT](LICENSE)
 
-Projekt powstał przy użyciu Google Gemini.
+Projekt powstał przy użyciu Google Gemini. Feedback jest mile widziany — nie jestem programistą, więc mogą występować jakieś niedociągnięcia lub błędy.
