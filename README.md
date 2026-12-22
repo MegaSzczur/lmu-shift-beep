@@ -8,6 +8,7 @@
     <img alt="Rust" src="https://img.shields.io/badge/Rust-stable-FE8500?style=flat-square" />
     <a href="LICENSE"><img alt="Licencja MIT" src="https://img.shields.io/badge/Licencja-MIT-4B5563?style=flat-square" /></a>
   </p>
+  <p><strong>Polski</strong> · <a href="README.en.md">English</a></p>
 </div>
 
 Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/watch?v=9aLDwIj8SJg) · [Arkusz](https://docs.google.com/spreadsheets/d/1pkg5TlZGw_1MsR1xso5ICXKwpSZ9RyerXNkgK9ln5lc/edit?usp=sharing)
