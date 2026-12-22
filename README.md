@@ -1,31 +1,31 @@
 <div align="center">
   <img src="assets/logo.png" alt="LMU GT3 Optimal Shift Beep" width="96" height="96" />
   <h1>LMU GT3 Optimal Shift Beep</h1>
-  <p>Lekka aplikacja na Windows (~4,4 MB, bez SimHuba) z sygnałem dźwiękowym i paskiem HUD dla aut LMGT3 w <strong>Le Mans Ultimate</strong>.</p>
+  <p>Lightweight Windows app (~4.4 MB, no SimHub needed) with an audio shift cue and optional HUD bar for LMGT3 cars in <strong>Le Mans Ultimate</strong>.</p>
   <p>
-    <a href="https://github.com/MegaSzczur/lmu-shift-beep/releases/latest"><img alt="Pobierz v1.0.0" src="https://img.shields.io/badge/Pobierz-v1.0.0-105BFF?style=flat-square" /></a>
+    <a href="https://github.com/MegaSzczur/lmu-shift-beep/releases/latest"><img alt="Download v1.0.0" src="https://img.shields.io/badge/Download-v1.0.0-105BFF?style=flat-square" /></a>
     <img alt="Windows" src="https://img.shields.io/badge/Windows-x64-21232E?style=flat-square" />
     <img alt="Rust" src="https://img.shields.io/badge/Rust-stable-FE8500?style=flat-square" />
-    <a href="LICENSE"><img alt="Licencja MIT" src="https://img.shields.io/badge/Licencja-MIT-4B5563?style=flat-square" /></a>
+    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-4B5563?style=flat-square" /></a>
   </p>
-  <p><strong>Polski</strong> · <a href="README.en.md">English</a></p>
+  <p><strong>English</strong> · <a href="README.pl.md">Polski</a></p>
 </div>
 
-Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/watch?v=9aLDwIj8SJg) · [Arkusz](https://docs.google.com/spreadsheets/d/1pkg5TlZGw_1MsR1xso5ICXKwpSZ9RyerXNkgK9ln5lc/edit?usp=sharing)
+Shift point data by **Blamant** — [YouTube](https://www.youtube.com/watch?v=9aLDwIj8SJg) · [Spreadsheet](https://docs.google.com/spreadsheets/d/1pkg5TlZGw_1MsR1xso5ICXKwpSZ9RyerXNkgK9ln5lc/edit?usp=sharing)
 
-## Co ma
-- tryb predykcyjny (`dRPM/dt`, domyślnie `450 ms`) i stałe offsety na bieg
-- pomiar czasu reakcji po zmianie biegu (przycisk *Ustaw*)
-- 3 wbudowane dźwięki `.wav` + import własnych `.wav` / `.mp3`
-- nakładkę HUD (bieg, click-through, pozycja, rozmiar, przezroczystość; wymaga trybu *Borderless* lub *Windowed*)
-- auto-rozpoznawanie aut i przełożeń (*Standard* / *Le Mans*) + ręczne nadpisania
-- motywy: ciemny, jasny i OLED
-- 7 języków (PL, EN, DE, ES, PT, IT, FR)
-- wyciszenie w boksach, na limiterze, na `R`/`N`/`6`, przy małym gazie, w menu i dla innych klas
+## Features
+- predictive mode (`dRPM/dt`, default `450 ms`) and static per-gear offsets
+- live shift reaction readout (one-click *Sync* to lead time)
+- 3 built-in `.wav` chimes + custom `.wav` / `.mp3` import
+- HUD overlay bar (gear, click-through lock, drag/resize, opacity; requires *Borderless* or *Windowed* mode)
+- automatic car & gearing detection (*Standard* / *Le Mans*) + per-car overrides
+- themes: Dark, Light, and OLED
+- 7 languages (EN, PL, DE, ES, PT, IT, FR)
+- muted in pits, limiter, `R`/`N`/`6`, low throttle, menus, and other classes
 
-## Bazowe punkty zmiany biegów (RPM)
+## Base shift points (RPM)
 
-| Auto | Standard | Le Mans |
+| Car | Standard | Le Mans |
 | --- | ---: | ---: |
 | Ferrari 296 LMGT3 | 7300 | 7300 |
 | Aston Martin Vantage AMR LMGT3 | 6950 | 6950 |
@@ -38,9 +38,9 @@ Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/
 | Lamborghini Huracan LMGT3 Evo2 | 8200 | 8100 |
 | Corvette Z06 LMGT3.R | 7600 | 7700 |
 
-## Konfiguracja telemetrii (raz)
-1. Pobierz `rFactor2SharedMemoryMapPlugin64.dll` z [rF2SharedMemoryMapPlugin](https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin) i wrzuć do `<LMU>\Plugins\`.
-2. W `<LMU>\UserData\player\CustomPluginVariables.JSON` ustaw (zostaw spację przed `Enabled`):
+## Telemetry setup (one-time)
+1. Download `rFactor2SharedMemoryMapPlugin64.dll` from [rF2SharedMemoryMapPlugin](https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin) and copy it into `<LMU>\Plugins\`.
+2. In `<LMU>\UserData\player\CustomPluginVariables.JSON`, set (keep the leading space in `" Enabled"`):
    ```json
    {
      "rFactor2SharedMemoryMapPlugin64.dll": {
@@ -49,20 +49,20 @@ Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/
    }
    ```
 
-## Pliki użytkownika
-Wszystko zapisuje się w `%AppData%\LmuShiftBeep\`:
-- `settings.json`, `cars.override.json` — ustawienia
-- `sounds\` — własne dźwięki
-- `logos\` — opcjonalne ikony aut PNG (np. `ferrari.png`); bez nich są zwykłe odznaki
+## User files
+Everything is stored in `%AppData%\LmuShiftBeep\`:
+- `settings.json`, `cars.override.json` — settings
+- `sounds\` — custom audio files
+- `logos\` — optional custom PNG car icons (e.g. `ferrari.png`); falls back to built-in geometric badges
 
 ## SmartScreen
-Plik `.exe` nie jest podpisany — przy pierwszym uruchomieniu kliknij *Więcej informacji → Uruchom mimo to*.
+The `.exe` is unsigned — on first launch, click *More info → Run anyway*.
 
-## Budowanie
+## Build
 ```powershell
 cargo test
 cargo build --release
 ```
 
-## Licencja
+## License
 [MIT](LICENSE)
