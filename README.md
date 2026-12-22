@@ -11,6 +11,12 @@
   <p><strong>English</strong> · <a href="README.pl.md">Polski</a></p>
 </div>
 
+<p align="center">
+  <img src="assets/screenshots/main-dark.png" alt="Main tab" width="46%" />
+  &nbsp;&nbsp;
+  <img src="assets/screenshots/cars-dark.jpg" alt="Cars / Advanced tab" width="46%" />
+</p>
+
 Shift point data by **Blamant** — [YouTube](https://www.youtube.com/watch?v=9aLDwIj8SJg) · [Spreadsheet](https://docs.google.com/spreadsheets/d/1pkg5TlZGw_1MsR1xso5ICXKwpSZ9RyerXNkgK9ln5lc/edit?usp=sharing)
 
 ## Features

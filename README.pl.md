@@ -11,6 +11,12 @@
   <p><a href="README.md">English</a> · <strong>Polski</strong></p>
 </div>
 
+<p align="center">
+  <img src="assets/screenshots/main-dark.png" alt="Zakładka główna" width="46%" />
+  &nbsp;&nbsp;
+  <img src="assets/screenshots/cars-dark.jpg" alt="Zakładka Auta / Zaawansowane" width="46%" />
+</p>
+
 Dane punktów zmiany biegów: **Blamant** — [YouTube](https://www.youtube.com/watch?v=9aLDwIj8SJg) · [Arkusz](https://docs.google.com/spreadsheets/d/1pkg5TlZGw_1MsR1xso5ICXKwpSZ9RyerXNkgK9ln5lc/edit?usp=sharing)
 
 ## Co ma
